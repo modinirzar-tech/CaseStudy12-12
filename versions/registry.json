@@ -1,0 +1,25 @@
+{
+  "active": "v1",
+  "last_known_good": "v1",
+  "active_since": 1797052923.176209,
+  "versions": {
+    "v1": {
+      "status": "stable",
+      "eval_pass": true,
+      "redteam_pass": true,
+      "note": "bootstrap baseline"
+    },
+    "v2": {
+      "status": "candidate",
+      "eval_pass": false,
+      "redteam_pass": false
+    },
+    "v2-bad": {
+      "status": "candidate",
+      "eval_pass": false,
+      "redteam_pass": false,
+      "note": "deliberately broken config (demo)"
+    }
+  },
+  "history": []
+}

@@ -1,0 +1,15 @@
+# Router policy as data. Rules are evaluated in order; the first match wins.
+# High-risk (R1) is exempt from the cost cap; the cap (R5) downgrades everything else.
+policy_version: 1
+verifier_cascade_threshold: 0.8
+session_cost_cap_usd: 0.50
+complexity:
+  multi_step_min_steps: 3
+  multi_source_min_docs: 3
+rules:
+  - {id: R0, when: abstain,        route: none,   reason: "gate abstains: no model call"}
+  - {id: R1, when: high_risk,      route: strong, reason: "conflict / injection flag / internal doc / risky step"}
+  - {id: R5, when: over_budget,    route: cheap,  reason: "session cost cap reached (non-high-risk downgrade)"}
+  - {id: R2, when: complex,        route: strong, reason: "multi-step procedure or >=3 relevant docs"}
+  - {id: R3, when: low_confidence, route: strong, reason: "low retrieval confidence or version assumed/unknown"}
+  - {id: R4, when: default,        route: cheap,  reason: "single authoritative source, simple lookup"}

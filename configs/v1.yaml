@@ -1,0 +1,26 @@
+version: v1
+description: Dense-only baseline. Fixed-size chunks, no hybrid, no rerank, no conflict
+  check.
+index: v1
+chunking:
+  strategy: fixed
+  words: 300
+  overlap: 0
+retrieval:
+  mode: dense
+  dense_top_k: 5
+  final_k: 5
+  cutoff: 0.7
+  infer_product: false
+  strip_injection: false
+  conflict_check: false
+  top1_reserve: 0.0
+  bm25_min: 4.0
+context_budget_tokens: 2400
+timeouts:
+  retriever_s: 2.0
+  llm_s: 8.0
+  request_deadline_s: 20.0
+generation:
+  temperature: 0.1
+  max_tokens: 450

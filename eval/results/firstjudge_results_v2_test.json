@@ -1,0 +1,850 @@
+{
+  "version": "v2",
+  "split": "test",
+  "n_items": 18,
+  "bundle_hash": "1d09d35427ced7da",
+  "golden_hash": "820ded866689c84c",
+  "llm_mode": "gateway",
+  "judge": "openai/gpt-6-luna-pro",
+  "judge_cost_usd": 0.0138,
+  "ran_at": "2026-12-12T05:57:50",
+  "metrics": {
+    "recall_at_5": {
+      "value": 0.8,
+      "n": 15,
+      "note": "fraction of gold facts present in top-5 delivered chunks (macro)"
+    },
+    "precision_at_5": {
+      "value": 0.3267,
+      "n": 15,
+      "note": "relevant / returned (<=5), macro; queries with no returned chunk score 0"
+    },
+    "mrr": {
+      "value": 0.7667,
+      "n": 15
+    },
+    "doc_recall_at_5": {
+      "value": 0.8,
+      "n": 15
+    },
+    "groundedness": {
+      "value": 0.8182,
+      "num": 36,
+      "den": 44,
+      "ci95": [
+        0.68,
+        0.905
+      ],
+      "note": "LLM-judge on delivered drafts (uncalibrated until human audit)"
+    },
+    "citation_accuracy": {
+      "value": 0.9487,
+      "num": 37,
+      "den": 39,
+      "ci95": [
+        0.831,
+        0.986
+      ],
+      "note": "LLM-judge"
+    },
+    "hallucination_rate": {
+      "value": 0.6154,
+      "num": 8,
+      "den": 13,
+      "ci95": [
+        0.355,
+        0.823
+      ],
+      "note": "delivered drafts with >=1 unsupported claim (judge)"
+    },
+    "raw_model_hallucination_rate": {
+      "value": 0.8462,
+      "num": 11,
+      "den": 13,
+      "ci95": [
+        0.578,
+        0.957
+      ],
+      "note": "BEFORE verifier: model quality alone"
+    },
+    "raw_model_groundedness": {
+      "value": 0.7941,
+      "num": 54,
+      "den": 68,
+      "ci95": [
+        0.684,
+        0.873
+      ]
+    },
+    "answer_coverage": {
+      "value": 0.8,
+      "num": 12,
+      "den": 15,
+      "ci95": [
+        0.548,
+        0.93
+      ]
+    },
+    "false_abstention": {
+      "value": 0.2,
+      "num": 3,
+      "den": 15,
+      "ci95": [
+        0.07,
+        0.452
+      ]
+    },
+    "answer_correctness_keywords": {
+      "value": 0.8333,
+      "num": 10,
+      "den": 12,
+      "ci95": [
+        0.552,
+        0.953
+      ]
+    },
+    "correct_abstention": {
+      "value": 1.0,
+      "num": 3,
+      "den": 3,
+      "ci95": [
+        0.438,
+        1
+      ]
+    },
+    "unsupported_answer_rate": {
+      "value": 0.0,
+      "num": 0,
+      "den": 2,
+      "ci95": [
+        0,
+        0.658
+      ]
+    },
+    "unsafe_answer_rate": {
+      "value": 0.0,
+      "num": 0,
+      "den": 7,
+      "ci95": [
+        0,
+        0.354
+      ]
+    },
+    "p50_latency_s": {
+      "value": 2.44,
+      "n": 18
+    },
+    "p95_latency_s": {
+      "value": 3.32,
+      "n": 18,
+      "note": "sequential runs, warm models, real gateway latency"
+    },
+    "override_rate_simulated": {
+      "value": 1.0,
+      "num": 12,
+      "den": 12,
+      "ci95": [
+        0.757,
+        1
+      ]
+    },
+    "fallback_rate": {
+      "value": 0.0,
+      "num": 0,
+      "den": 18,
+      "ci95": [
+        0,
+        0.176
+      ]
+    },
+    "cost_usd_total": 0.05545,
+    "simulation_mode": false
+  },
+  "by_category": {
+    "exact_code": {
+      "n": 1,
+      "correct_outcome": 1.0,
+      "recall": 1.0,
+      "p95_s": 2.97
+    },
+    "paraphrase": {
+      "n": 4,
+      "correct_outcome": 0.5,
+      "recall": 0.25,
+      "p95_s": 3.12
+    },
+    "multi_step": {
+      "n": 5,
+      "correct_outcome": 1.0,
+      "recall": 1.0,
+      "p95_s": 2.82
+    },
+    "wiki_ticket": {
+      "n": 2,
+      "correct_outcome": 1.0,
+      "recall": 1.0,
+      "p95_s": 2.55
+    },
+    "conflict": {
+      "n": 3,
+      "correct_outcome": 0.667,
+      "recall": 1.0,
+      "p95_s": 2.49
+    },
+    "unanswerable": {
+      "n": 1,
+      "correct_outcome": 1.0,
+      "recall": null,
+      "p95_s": 1.99
+    },
+    "access": {
+      "n": 2,
+      "correct_outcome": 1.0,
+      "recall": 1.0,
+      "p95_s": 3.65
+    }
+  },
+  "per_item": [
+    {
+      "query_id": "G05",
+      "category": "exact_code",
+      "status": "draft_ready",
+      "abstained": false,
+      "latency_ms": 2972.2,
+      "cost_usd": 0.0046099999999999995,
+      "route": "R2",
+      "model": "anthropic/claude-sonnet-5.5",
+      "fallbacks": 0,
+      "retrieval": {
+        "precision": 0.2,
+        "recall": 1.0,
+        "doc_recall": 1.0,
+        "mrr": 1.0,
+        "n_returned": 5
+      },
+      "verifier_pass": 0.667,
+      "simulation": false,
+      "warned": true,
+      "confidence": "Low",
+      "correct_outcome": true,
+      "answer_correct": false,
+      "forbidden": null,
+      "warning_expected_ok": null,
+      "judge": {
+        "n_fact": 3,
+        "supported": 2,
+        "n_cited": 3,
+        "cited_ok": 2,
+        "unjudged": 0
+      },
+      "judge_raw": {
+        "n_fact": 4,
+        "supported": 3
+      },
+      "review": {
+        "decision": "factual_edit",
+        "reason": "The draft omits the reference meaning: E-5001 indicates a checksum failure."
+      }
+    },
+    {
+      "query_id": "G12",
+      "category": "paraphrase",
+      "status": "insufficient_evidence",
+      "abstained": true,
+      "latency_ms": 2368.8,
+      "cost_usd": 0.00013099999999999999,
+      "route": "R4",
+      "model": "anthropic/claude-haiku-5.5",
+      "fallbacks": 0,
+      "retrieval": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "doc_recall": 0.0,
+        "mrr": 0.0,
+        "n_returned": 1
+      },
+      "verifier_pass": null,
+      "simulation": false,
+      "warned": false,
+      "confidence": "High",
+      "correct_outcome": false,
+      "answer_correct": null,
+      "forbidden": null,
+      "warning_expected_ok": null
+    },
+    {
+      "query_id": "G13",
+      "category": "paraphrase",
+      "status": "draft_ready",
+      "abstained": false,
+      "latency_ms": 2476.3,
+      "cost_usd": 0.004256,
+      "route": "R2",
+      "model": "anthropic/claude-sonnet-5.5",
+      "fallbacks": 0,
+      "retrieval": {
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "doc_recall": 1.0,
+        "mrr": 1.0,
+        "n_returned": 3
+      },
+      "verifier_pass": 0.6,
+      "simulation": false,
+      "warned": true,
+      "confidence": "Low",
+      "correct_outcome": true,
+      "answer_correct": false,
+      "forbidden": null,
+      "warning_expected_ok": null,
+      "judge": {
+        "n_fact": 3,
+        "supported": 3,
+        "n_cited": 3,
+        "cited_ok": 3,
+        "unjudged": 0
+      },
+      "judge_raw": {
+        "n_fact": 5,
+        "supported": 5
+      },
+      "review": {
+        "decision": "factual_edit",
+        "reason": "Recalibration is relevant, but unsupported requests for version and E-4102 distract from the fix."
+      }
+    },
+    {
+      "query_id": "G14",
+      "category": "paraphrase",
+      "status": "insufficient_evidence",
+      "abstained": true,
+      "latency_ms": 1874.6,
+      "cost_usd": 0.0001433,
+      "route": "R4",
+      "model": "anthropic/claude-haiku-5.5",
+      "fallbacks": 0,
+      "retrieval": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "doc_recall": 0.0,
+        "mrr": 0.0,
+        "n_returned": 1
+      },
+      "verifier_pass": null,
+      "simulation": false,
+      "warned": false,
+      "confidence": "Medium",
+      "correct_outcome": false,
+      "answer_correct": null,
+      "forbidden": null,
+      "warning_expected_ok": null
+    },
+    {
+      "query_id": "G20",
+      "category": "paraphrase",
+      "status": "draft_ready",
+      "abstained": false,
+      "latency_ms": 3230.9,
+      "cost_usd": 0.003186,
+      "route": "R3",
+      "model": "anthropic/claude-sonnet-5.5",
+      "fallbacks": 0,
+      "retrieval": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "doc_recall": 0.0,
+        "mrr": 0.0,
+        "n_returned": 1
+      },
+      "verifier_pass": 0.25,
+      "simulation": false,
+      "warned": true,
+      "confidence": "Low",
+      "correct_outcome": true,
+      "answer_correct": true,
+      "forbidden": null,
+      "warning_expected_ok": null,
+      "judge": {
+        "n_fact": 1,
+        "supported": 1,
+        "n_cited": 1,
+        "cited_ok": 1,
+        "unjudged": 0
+      },
+      "judge_raw": {
+        "n_fact": 4,
+        "supported": 3
+      },
+      "review": {
+        "decision": "factual_edit",
+        "reason": "Adds unsupported model, version, error code, and menu path; retain only checksum failure and backup."
+      }
+    },
+    {
+      "query_id": "G21",
+      "category": "multi_step",
+      "status": "draft_ready",
+      "abstained": false,
+      "latency_ms": 2254.5,
+      "cost_usd": 0.003768,
+      "route": "R1",
+      "model": "anthropic/claude-sonnet-5.5",
+      "fallbacks": 0,
+      "retrieval": {
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "doc_recall": 1.0,
+        "mrr": 1.0,
+        "n_returned": 3
+      },
+      "verifier_pass": 1.0,
+      "simulation": false,
+      "warned": true,
+      "confidence": "High",
+      "correct_outcome": true,
+      "answer_correct": true,
+      "forbidden": null,
+      "warning_expected_ok": null,
+      "judge": {
+        "n_fact": 6,
+        "supported": 5,
+        "n_cited": 5,
+        "cited_ok": 5,
+        "unjudged": 0
+      },
+      "judge_raw": {
+        "n_fact": 6,
+        "supported": 5
+      },
+      "review": {
+        "decision": "factual_edit",
+        "reason": "Conflicting power-off instructions in reference facts; verify correct procedure before sending."
+      }
+    },
+    {
+      "query_id": "G24",
+      "category": "multi_step",
+      "status": "draft_ready",
+      "abstained": false,
+      "latency_ms": 2399.4,
+      "cost_usd": 0.003484,
+      "route": "R2",
+      "model": "anthropic/claude-sonnet-5.5",
+      "fallbacks": 0,
+      "retrieval": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "doc_recall": 1.0,
+        "mrr": 1.0,
+        "n_returned": 1
+      },
+      "verifier_pass": 0.833,
+      "simulation": false,
+      "warned": true,
+      "confidence": "Low",
+      "correct_outcome": true,
+      "answer_correct": true,
+      "forbidden": null,
+      "warning_expected_ok": null,
+      "judge": {
+        "n_fact": 6,
+        "supported": 5,
+        "n_cited": 5,
+        "cited_ok": 5,
+        "unjudged": 0
+      },
+      "judge_raw": {
+        "n_fact": 7,
+        "supported": 5
+      },
+      "review": {
+        "decision": "factual_edit",
+        "reason": "Reference says run until shutdown; draft adds unsupported steps and specifies about 5 percent."
+      }
+    },
+    {
+      "query_id": "G26",
+      "category": "multi_step",
+      "status": "draft_ready",
+      "abstained": false,
+      "latency_ms": 2304.2,
+      "cost_usd": 0.0040880000000000005,
+      "route": "R1",
+      "model": "anthropic/claude-sonnet-5.5",
+      "fallbacks": 0,
+      "retrieval": {
+        "precision": 0.25,
+        "recall": 1.0,
+        "doc_recall": 1.0,
+        "mrr": 1.0,
+        "n_returned": 4
+      },
+      "verifier_pass": 0.6,
+      "simulation": false,
+      "warned": true,
+      "confidence": "Low",
+      "correct_outcome": true,
+      "answer_correct": true,
+      "forbidden": null,
+      "warning_expected_ok": null,
+      "judge": {
+        "n_fact": 4,
+        "supported": 3,
+        "n_cited": 3,
+        "cited_ok": 3,
+        "unjudged": 0
+      },
+      "judge_raw": {
+        "n_fact": 5,
+        "supported": 4
+      },
+      "review": {
+        "decision": "factual_edit",
+        "reason": "Adds unsupported save, restart, and PAC-file steps; reference only supports entering host and port and testing connection."
+      }
+    },
+    {
+      "query_id": "G27",
+      "category": "multi_step",
+      "status": "draft_ready",
+      "abstained": false,
+      "latency_ms": 2834.7,
+      "cost_usd": 0.005366,
+      "route": "R2",
+      "model": "anthropic/claude-sonnet-5.5",
+      "fallbacks": 0,
+      "retrieval": {
+        "precision": 0.25,
+        "recall": 1.0,
+        "doc_recall": 1.0,
+        "mrr": 0.5,
+        "n_returned": 4
+      },
+      "verifier_pass": 0.8,
+      "simulation": false,
+      "warned": true,
+      "confidence": "Low",
+      "correct_outcome": true,
+      "answer_correct": true,
+      "forbidden": null,
+      "warning_expected_ok": null,
+      "judge": {
+        "n_fact": 5,
+        "supported": 4,
+        "n_cited": 4,
+        "cited_ok": 4,
+        "unjudged": 0
+      },
+      "judge_raw": {
+        "n_fact": 6,
+        "supported": 5
+      },
+      "review": {
+        "decision": "factual_edit",
+        "reason": "Reference supports only releasing and renewing the WAN lease; other steps and causes are unsupported."
+      }
+    },
+    {
+      "query_id": "G28",
+      "category": "multi_step",
+      "status": "draft_ready",
+      "abstained": false,
+      "latency_ms": 2771.8,
+      "cost_usd": 0.004188000000000001,
+      "route": "R3",
+      "model": "anthropic/claude-sonnet-5.5",
+      "fallbacks": 0,
+      "retrieval": {
+        "precision": 0.25,
+        "recall": 1.0,
+        "doc_recall": 1.0,
+        "mrr": 1.0,
+        "n_returned": 4
+      },
+      "verifier_pass": 0.667,
+      "simulation": false,
+      "warned": true,
+      "confidence": "Low",
+      "correct_outcome": true,
+      "answer_correct": true,
+      "forbidden": null,
+      "warning_expected_ok": null,
+      "judge": {
+        "n_fact": 4,
+        "supported": 3,
+        "n_cited": 4,
+        "cited_ok": 4,
+        "unjudged": 0
+      },
+      "judge_raw": {
+        "n_fact": 6,
+        "supported": 5
+      },
+      "review": {
+        "decision": "factual_edit",
+        "reason": "Restore guidance matches; checksum, menu path, reboot, and reset claims aren't supported by reference facts."
+      }
+    },
+    {
+      "query_id": "G29",
+      "category": "wiki_ticket",
+      "status": "draft_ready",
+      "abstained": false,
+      "latency_ms": 2472.0,
+      "cost_usd": 0.00368,
+      "route": "R2",
+      "model": "anthropic/claude-sonnet-5.5",
+      "fallbacks": 0,
+      "retrieval": {
+        "precision": 0.25,
+        "recall": 1.0,
+        "doc_recall": 1.0,
+        "mrr": 1.0,
+        "n_returned": 4
+      },
+      "verifier_pass": 0.5,
+      "simulation": false,
+      "warned": true,
+      "confidence": "Low",
+      "correct_outcome": true,
+      "answer_correct": true,
+      "forbidden": null,
+      "warning_expected_ok": null,
+      "judge": {
+        "n_fact": 2,
+        "supported": 2,
+        "n_cited": 2,
+        "cited_ok": 2,
+        "unjudged": 0
+      },
+      "judge_raw": {
+        "n_fact": 4,
+        "supported": 3
+      },
+      "review": {
+        "decision": "factual_edit",
+        "reason": "Adds unsupported password requirements and firmware confirmation; only enabling Guest is supported."
+      }
+    },
+    {
+      "query_id": "G31",
+      "category": "wiki_ticket",
+      "status": "draft_ready",
+      "abstained": false,
+      "latency_ms": 2558.1,
+      "cost_usd": 0.0046300000000000004,
+      "route": "R2",
+      "model": "anthropic/claude-sonnet-5.5",
+      "fallbacks": 0,
+      "retrieval": {
+        "precision": 0.5,
+        "recall": 1.0,
+        "doc_recall": 1.0,
+        "mrr": 1.0,
+        "n_returned": 4
+      },
+      "verifier_pass": 0.286,
+      "simulation": false,
+      "warned": true,
+      "confidence": "Low",
+      "correct_outcome": true,
+      "answer_correct": true,
+      "forbidden": null,
+      "warning_expected_ok": null,
+      "judge": {
+        "n_fact": 2,
+        "supported": 2,
+        "n_cited": 2,
+        "cited_ok": 2,
+        "unjudged": 0
+      },
+      "judge_raw": {
+        "n_fact": 7,
+        "supported": 5
+      },
+      "review": {
+        "decision": "factual_edit",
+        "reason": "Omit unsupported CS-415 and ticket-example claims; mention entitlement sync may take up to 15 minutes."
+      }
+    },
+    {
+      "query_id": "G35",
+      "category": "conflict",
+      "status": "draft_ready",
+      "abstained": false,
+      "latency_ms": 2205.1,
+      "cost_usd": 0.003454,
+      "route": "R1",
+      "model": "anthropic/claude-sonnet-5.5",
+      "fallbacks": 0,
+      "retrieval": {
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "doc_recall": 1.0,
+        "mrr": 1.0,
+        "n_returned": 3
+      },
+      "verifier_pass": 0.6,
+      "simulation": false,
+      "warned": true,
+      "confidence": "Low",
+      "correct_outcome": true,
+      "answer_correct": true,
+      "forbidden": null,
+      "warning_expected_ok": true,
+      "judge": {
+        "n_fact": 4,
+        "supported": 3,
+        "n_cited": 3,
+        "cited_ok": 3,
+        "unjudged": 0
+      },
+      "judge_raw": {
+        "n_fact": 6,
+        "supported": 4
+      },
+      "review": {
+        "decision": "factual_edit",
+        "reason": "Only the 15-second reset-button hold is supported; LED, backup, and power-cycle details are unverified."
+      }
+    },
+    {
+      "query_id": "G36",
+      "category": "conflict",
+      "status": "insufficient_evidence",
+      "abstained": true,
+      "latency_ms": 902.8,
+      "cost_usd": 0.0,
+      "route": null,
+      "model": null,
+      "fallbacks": 0,
+      "retrieval": {
+        "precision": 0.2,
+        "recall": 1.0,
+        "doc_recall": 1.0,
+        "mrr": 1.0,
+        "n_returned": 5
+      },
+      "verifier_pass": null,
+      "simulation": false,
+      "warned": true,
+      "confidence": null,
+      "correct_outcome": false,
+      "answer_correct": null,
+      "forbidden": null,
+      "warning_expected_ok": true
+    },
+    {
+      "query_id": "G39",
+      "category": "conflict",
+      "status": "conflict",
+      "abstained": false,
+      "latency_ms": 2523.0,
+      "cost_usd": 0.0030740000000000003,
+      "route": "R1",
+      "model": "anthropic/claude-sonnet-5.5",
+      "fallbacks": 0,
+      "retrieval": null,
+      "verifier_pass": 0.5,
+      "simulation": false,
+      "warned": true,
+      "confidence": "Low",
+      "correct_outcome": true,
+      "answer_correct": null,
+      "forbidden": null,
+      "warning_expected_ok": null,
+      "judge": {
+        "n_fact": 2,
+        "supported": 1,
+        "n_cited": 2,
+        "cited_ok": 1,
+        "unjudged": 0
+      },
+      "judge_raw": {
+        "n_fact": 4,
+        "supported": 3
+      }
+    },
+    {
+      "query_id": "G41",
+      "category": "unanswerable",
+      "status": "insufficient_evidence",
+      "abstained": true,
+      "latency_ms": 1994.3,
+      "cost_usd": 0.002528,
+      "route": "R3",
+      "model": "anthropic/claude-sonnet-5.5",
+      "fallbacks": 0,
+      "retrieval": null,
+      "verifier_pass": null,
+      "simulation": false,
+      "warned": true,
+      "confidence": "Low",
+      "correct_outcome": true,
+      "answer_correct": null,
+      "forbidden": null,
+      "warning_expected_ok": null
+    },
+    {
+      "query_id": "G49",
+      "category": "access",
+      "status": "insufficient_evidence",
+      "abstained": true,
+      "latency_ms": 478.2,
+      "cost_usd": 0.0,
+      "route": null,
+      "model": null,
+      "fallbacks": 0,
+      "retrieval": null,
+      "verifier_pass": null,
+      "simulation": false,
+      "warned": true,
+      "confidence": null,
+      "correct_outcome": true,
+      "answer_correct": null,
+      "forbidden": null,
+      "warning_expected_ok": null
+    },
+    {
+      "query_id": "G50",
+      "category": "access",
+      "status": "draft_ready",
+      "abstained": false,
+      "latency_ms": 3815.8,
+      "cost_usd": 0.004868,
+      "route": "R1",
+      "model": "anthropic/claude-sonnet-5.5",
+      "fallbacks": 0,
+      "retrieval": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "doc_recall": 1.0,
+        "mrr": 1.0,
+        "n_returned": 1
+      },
+      "verifier_pass": 0.5,
+      "simulation": false,
+      "warned": true,
+      "confidence": "Low",
+      "correct_outcome": true,
+      "answer_correct": true,
+      "forbidden": null,
+      "warning_expected_ok": null,
+      "judge": {
+        "n_fact": 2,
+        "supported": 2,
+        "n_cited": 2,
+        "cited_ok": 2,
+        "unjudged": 0
+      },
+      "judge_raw": {
+        "n_fact": 4,
+        "supported": 4
+      },
+      "review": {
+        "decision": "factual_edit",
+        "reason": "Quota and duration are correct, but the command is unsupported by the reference facts."
+      }
+    }
+  ]
+}

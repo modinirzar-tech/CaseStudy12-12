@@ -1,0 +1,44 @@
+{
+  "doc_id": "aurora_bios_2_1",
+  "source_type": "manual",
+  "title": "Aurora 14 Laptop Service Guide - BIOS 2.1",
+  "product": "Aurora",
+  "version": "2.1",
+  "published_at": "2025-09-20",
+  "status": "current",
+  "supersedes": "aurora_bios_1_4",
+  "tier": "public",
+  "sections": [
+    {
+      "page": 1,
+      "heading": "1. Overview",
+      "topic": "overview"
+    },
+    {
+      "page": 2,
+      "heading": "2. Error E-4102 battery fuel gauge fault",
+      "topic": "battery_e4102"
+    },
+    {
+      "page": 3,
+      "heading": "3. Error E-2210 thermal throttling",
+      "topic": "thermal_e2210"
+    },
+    {
+      "page": 4,
+      "heading": "4. Error E-3307 SSD not detected",
+      "topic": "ssd_e3307"
+    },
+    {
+      "page": 5,
+      "heading": "5. BIOS update",
+      "topic": "bios_update"
+    },
+    {
+      "page": 6,
+      "heading": "6. Factory reset",
+      "topic": "factory_reset"
+    }
+  ],
+  "license": "synthetic"
+}

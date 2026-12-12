@@ -1,0 +1,17 @@
+# Tested on Linux, Python 3.14 (3.11+ should work)
+streamlit>=1.40
+numpy
+pandas
+scikit-learn
+rank-bm25
+sentence-transformers
+faiss-cpu
+pydantic>=2
+pyyaml
+plotly
+fpdf2
+pypdf
+openai>=1.40
+python-dotenv
+pytest
+requests

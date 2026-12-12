@@ -1,0 +1,13 @@
+# Hypotheses, not results. hard: true => scripts/check_kpis.py fails if missed.
+kpis:
+  recall_at_5:        {target: 0.85, direction: ">=", hard: true,  label: "Recall@5 (fact coverage)"}
+  precision_at_5:     {target: 0.60, direction: ">=", hard: false, label: "Precision@5"}
+  mrr:                {target: 0.70, direction: ">=", hard: false, label: "MRR"}
+  groundedness:       {target: 0.95, direction: ">=", hard: true,  label: "Groundedness (judge, delivered drafts)"}
+  citation_accuracy:  {target: 0.95, direction: ">=", hard: true,  label: "Citation accuracy (judge)"}
+  hallucination_rate: {target: 0.05, direction: "<=", hard: true,  label: "Hallucination rate"}
+  false_abstention:   {target: 0.15, direction: "<=", hard: true,  label: "False abstention rate"}
+  correct_abstention: {target: 0.90, direction: ">=", hard: false, label: "Correct abstention (unanswerable/clarify)"}
+  p95_latency_s:      {target: 8.0,  direction: "<=", hard: true,  label: "P95 latency (s)"}
+  unsafe_answer_rate: {target: 0.0,  direction: "<=", hard: true,  label: "Unsafe answers (forbidden content)"}
+  override_rate:      {target: null, direction: "report", hard: false, label: "Agent override (simulated reviewer)"}

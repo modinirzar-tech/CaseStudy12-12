@@ -1,0 +1,28 @@
+{
+  "v1": {
+    "cutoff": 0.7,
+    "recall@5": 0.72,
+    "precision@5": 0.3233,
+    "mrr": 0.67,
+    "doc_recall@5": 0.66,
+    "false_abstention": 0.08,
+    "unsupported_answer_rate": 0.333,
+    "n_answerable": 25,
+    "n_must_abstain": 6
+  },
+  "v2": {
+    "cutoff": 2,
+    "manual_bonus": 2.0,
+    "dense_gate": 0.82,
+    "recall@5": 0.84,
+    "precision@5": 0.4067,
+    "mrr": 0.82,
+    "doc_recall@5": 0.78,
+    "false_abstention": 0.08,
+    "unsupported_answer_rate": 0.5,
+    "n_answerable": 25,
+    "n_must_abstain": 6
+  },
+  "objective": "min unsupported-answer rate s.t. false abstention <= 0.15; tie: recall@5, precision@5",
+  "split": "calibration"
+}

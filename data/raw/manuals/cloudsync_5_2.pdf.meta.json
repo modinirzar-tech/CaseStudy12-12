@@ -1,0 +1,39 @@
+{
+  "doc_id": "cloudsync_5_2",
+  "source_type": "manual",
+  "title": "CloudSync Client Administration Guide - Version 5.2",
+  "product": "CloudSync",
+  "version": "5.2",
+  "published_at": "2025-10-05",
+  "status": "current",
+  "supersedes": "",
+  "tier": "public",
+  "sections": [
+    {
+      "page": 1,
+      "heading": "1. Overview",
+      "topic": "overview"
+    },
+    {
+      "page": 2,
+      "heading": "2. Error CS-901 sync token expired",
+      "topic": "cs901_token"
+    },
+    {
+      "page": 3,
+      "heading": "3. Error CS-415 quota exceeded",
+      "topic": "cs415_quota"
+    },
+    {
+      "page": 4,
+      "heading": "4. Error CS-733 certificate mismatch",
+      "topic": "cs733_cert"
+    },
+    {
+      "page": 5,
+      "heading": "5. Proxy setup",
+      "topic": "proxy_setup"
+    }
+  ],
+  "license": "synthetic"
+}

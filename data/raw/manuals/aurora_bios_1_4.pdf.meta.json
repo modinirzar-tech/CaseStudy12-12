@@ -1,0 +1,29 @@
+{
+  "doc_id": "aurora_bios_1_4",
+  "source_type": "manual",
+  "title": "Aurora 14 Laptop Service Guide - BIOS 1.4",
+  "product": "Aurora",
+  "version": "1.4",
+  "published_at": "2024-06-01",
+  "status": "superseded",
+  "supersedes": "",
+  "tier": "public",
+  "sections": [
+    {
+      "page": 1,
+      "heading": "1. Overview",
+      "topic": "overview"
+    },
+    {
+      "page": 2,
+      "heading": "2. Error E-2210 thermal throttling",
+      "topic": "thermal_e2210"
+    },
+    {
+      "page": 3,
+      "heading": "3. Error E-3307 SSD not detected",
+      "topic": "ssd_e3307"
+    }
+  ],
+  "license": "synthetic"
+}

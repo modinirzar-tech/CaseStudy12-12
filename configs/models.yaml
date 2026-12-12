@@ -1,0 +1,12 @@
+gateway:
+  base_url: https://openrouter.ai/api/v1
+  api_key_env: OPENROUTER_API_KEY
+# Prices are USD per token (from the gateway listing on 2026-12-12; verify before relying on cost numbers).
+models:
+  cheap:  {id: anthropic/claude-haiku-5.5,  provider: anthropic, price_in: 0.0000001, price_out: 0.0000005, label: "Model A (cheap)", reasoning: {enabled: false}}
+  strong: {id: anthropic/claude-sonnet-5.5, provider: anthropic, price_in: 0.000002,  price_out: 0.00001,   label: "Model B (strong)", reasoning: {effort: minimal}, headroom_tokens: 600}
+  xprov:  {id: openai/gpt-6-luna,           provider: openai,    price_in: 0.0000001, price_out: 0.0000005, label: "Model C (cross-provider fallback)", reasoning: {enabled: false}}
+judge:    {id: openai/gpt-6-luna-pro,       provider: openai,    price_in: 0.0000001, price_out: 0.0000005, reasoning: {enabled: false}}
+# Notes: these gateway models spend max_tokens on hidden reasoning unless it is disabled/minimised; the strong model cannot disable it.
+# Offline simulation adapters (used when no gateway is reachable; labelled SIMULATION in UI and logs).
+offline: {cheap: mock-a, strong: mock-b, xprov: mock-c}

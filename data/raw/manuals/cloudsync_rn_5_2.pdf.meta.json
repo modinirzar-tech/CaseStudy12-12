@@ -1,0 +1,24 @@
+{
+  "doc_id": "cloudsync_rn_5_2",
+  "source_type": "release_notes",
+  "title": "CloudSync 5.2 Release Notes",
+  "product": "CloudSync",
+  "version": "5.2",
+  "published_at": "2025-10-05",
+  "status": "current",
+  "supersedes": "",
+  "tier": "public",
+  "sections": [
+    {
+      "page": 1,
+      "heading": "1. What changed in 5.2",
+      "topic": "changes_5_2"
+    },
+    {
+      "page": 2,
+      "heading": "2. Known issues",
+      "topic": "known_issues"
+    }
+  ],
+  "license": "synthetic"
+}

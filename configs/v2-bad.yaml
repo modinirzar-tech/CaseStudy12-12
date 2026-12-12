@@ -1,0 +1,37 @@
+version: v2-bad
+description: Deliberately mis-configured V2 (retriever timeout 1 ms). Used to demo
+  automatic rollback.
+index: v2
+chunking:
+  strategy: structured
+  max_words: 220
+  overlap_words: 25
+retrieval:
+  mode: hybrid
+  dense_top_k: 20
+  bm25_top_k: 20
+  rrf_k: 60
+  rerank: true
+  rerank_candidates: 12
+  final_k: 5
+  cutoff: 2
+  infer_product: true
+  strip_injection: true
+  conflict_check: true
+  top1_reserve: 0.4
+  authority_bonus:
+    manual: 2.0
+    release_notes: 2.0
+    wiki: 0.6666666666666666
+    ticket: 0.0
+  dense_gate: 0.82
+  degraded_cosine_cutoff: 0.7
+  bm25_min: 4.0
+context_budget_tokens: 2400
+timeouts:
+  retriever_s: 0.001
+  llm_s: 8.0
+  request_deadline_s: 20.0
+generation:
+  temperature: 0.1
+  max_tokens: 450

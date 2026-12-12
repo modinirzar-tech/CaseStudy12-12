@@ -1,0 +1,116 @@
+{
+  "name": "v1",
+  "n_chunks": 65,
+  "embedding_model": "BAAI/bge-small-en-v1.5",
+  "chunking": {
+    "strategy": "fixed",
+    "words": 300,
+    "overlap": 0
+  },
+  "corpus_hash": "410d69ee10ff1f47",
+  "built_at": "2026-12-12T05:52:58",
+  "ingestion_report": [
+    {
+      "file": "aurora_bios_1_4.pdf",
+      "status": "ok",
+      "pages": 3,
+      "sections": 3
+    },
+    {
+      "file": "aurora_bios_2_1.pdf",
+      "status": "ok",
+      "pages": 6,
+      "sections": 6
+    },
+    {
+      "file": "cloudsync_5_2.pdf",
+      "status": "ok",
+      "pages": 5,
+      "sections": 5
+    },
+    {
+      "file": "cloudsync_rn_5_2.pdf",
+      "status": "ok",
+      "pages": 2,
+      "sections": 2
+    },
+    {
+      "file": "nx200_fw2_0.pdf",
+      "status": "ok",
+      "pages": 5,
+      "sections": 5
+    },
+    {
+      "file": "nx200_fw3_1.pdf",
+      "status": "ok",
+      "pages": 8,
+      "sections": 8
+    },
+    {
+      "file": "wiki_aurora_fan_noise_a.md",
+      "status": "ok",
+      "sections": 1
+    },
+    {
+      "file": "wiki_aurora_fan_noise_b.md",
+      "status": "ok",
+      "sections": 1
+    },
+    {
+      "file": "wiki_aurora_led_charging.md",
+      "status": "ok",
+      "sections": 1
+    },
+    {
+      "file": "wiki_cloudsync_cs901_old_fix.md",
+      "status": "ok",
+      "sections": 1
+    },
+    {
+      "file": "wiki_cloudsync_proxy_tips.md",
+      "status": "ok",
+      "sections": 1
+    },
+    {
+      "file": "wiki_cloudsync_sync_slow_tips.md",
+      "status": "ok",
+      "sections": 1
+    },
+    {
+      "file": "wiki_internal_cloudsync_admin_override.md",
+      "status": "ok",
+      "sections": 1
+    },
+    {
+      "file": "wiki_internal_nx200_engineering_unlock.md",
+      "status": "ok",
+      "sections": 1
+    },
+    {
+      "file": "wiki_nx200_dhcp_lease.md",
+      "status": "ok",
+      "sections": 1
+    },
+    {
+      "file": "wiki_nx200_guest_network.md",
+      "status": "ok",
+      "sections": 1
+    },
+    {
+      "file": "wiki_nx200_reset_quickref.md",
+      "status": "ok",
+      "sections": 1
+    },
+    {
+      "file": "wiki_nx200_wifi_dropouts_howto.md",
+      "status": "ok",
+      "sections": 1
+    },
+    {
+      "file": "tickets.json",
+      "status": "ok",
+      "tickets": 46
+    }
+  ],
+  "index_hash": "656e30f7926c8eff"
+}

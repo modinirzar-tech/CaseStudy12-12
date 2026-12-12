@@ -1,0 +1,39 @@
+{
+  "doc_id": "nx200_fw2_0",
+  "source_type": "manual",
+  "title": "NX-200 Router Service Guide - Firmware 2.0",
+  "product": "NX-200",
+  "version": "2.0",
+  "published_at": "2025-03-01",
+  "status": "superseded",
+  "supersedes": "",
+  "tier": "public",
+  "sections": [
+    {
+      "page": 1,
+      "heading": "1. Overview",
+      "topic": "overview"
+    },
+    {
+      "page": 2,
+      "heading": "2. Error E-4102 WAN link negotiation failure",
+      "topic": "wan_e4102"
+    },
+    {
+      "page": 3,
+      "heading": "3. Factory reset",
+      "topic": "factory_reset"
+    },
+    {
+      "page": 4,
+      "heading": "4. Wi-Fi dropouts",
+      "topic": "wifi_dropouts"
+    },
+    {
+      "page": 5,
+      "heading": "5. LED indicators",
+      "topic": "led_guide"
+    }
+  ],
+  "license": "synthetic"
+}

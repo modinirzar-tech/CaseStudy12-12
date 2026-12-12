@@ -1,0 +1,5 @@
+ran_at,version,split,bundle_hash,recall@5,precision@5,groundedness,hallucination,false_abstention,p95_s
+2026-12-12T05:57:28,v1,test,72fa9cbca80ba1a4,0.6,0.1867,0.907,0.2727,0.3333,4.05
+2026-12-12T05:57:50,v2,test,1d09d35427ced7da,0.8,0.3267,0.8182,0.6154,0.2,3.32
+2026-12-12T06:25:09,v1,test,72fa9cbca80ba1a4,0.6,0.1867,0.9375,0.2,0.3333,3.18
+2026-12-12T06:26:09,v2,test,1d09d35427ced7da,0.8,0.3267,0.9787,0.0667,0.0667,6.46
